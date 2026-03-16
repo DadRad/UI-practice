@@ -45,11 +45,11 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: 610976a909561f34fa82abebd566278f
-    name: EffectsVolume
+    name: Effects
   - guid: 2b5bfcbe5a5fb3b47a638e0296b7b7cf
-    name: MasterVolume
+    name: Master
   - guid: a8862ec9801de1a4db6fd43376498f64
-    name: MusicVolume
+    name: Music
   m_AudioMixerGroupViews:
   - guids:
     - f13682bcba637c44eb84425fb6c6d6f9

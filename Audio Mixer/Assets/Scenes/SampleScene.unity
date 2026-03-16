@@ -375,7 +375,7 @@ MonoBehaviour:
   m_FillRect: {fileID: 1716998384}
   m_HandleRect: {fileID: 537495484}
   m_Direction: 0
-  m_MinValue: 0.0001
+  m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 1
@@ -384,7 +384,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 199469366}
         m_TargetAssemblyTypeName: SoundsVolumeChanger, Assembly-CSharp
-        m_MethodName: ChangeMusicVolume
+        m_MethodName: SetVolume
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -407,6 +407,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundsVolumeChanger
   _audioMixerGroup: {fileID: 4145160272995513642, guid: 23aa3095b7c68334e8e0fe8c51f3f4bd, type: 2}
+  _parameterName: Music
 --- !u!1 &279569491
 GameObject:
   m_ObjectHideFlags: 0
@@ -2284,7 +2285,7 @@ MonoBehaviour:
   m_FillRect: {fileID: 1539219264}
   m_HandleRect: {fileID: 1171522313}
   m_Direction: 0
-  m_MinValue: 0.0001
+  m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 1
@@ -2293,7 +2294,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1006232598}
         m_TargetAssemblyTypeName: SoundsVolumeChanger, Assembly-CSharp
-        m_MethodName: ChangeMasterVolume
+        m_MethodName: SetVolume
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2316,6 +2317,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundsVolumeChanger
   _audioMixerGroup: {fileID: 24300002, guid: 23aa3095b7c68334e8e0fe8c51f3f4bd, type: 2}
+  _parameterName: Master
 --- !u!1 &1007401364
 GameObject:
   m_ObjectHideFlags: 0
@@ -2700,7 +2702,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 441e1555519aa074f9c47c80e95fb982, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundsSwitcher
-  _audioMixer: {fileID: 24100000, guid: 23aa3095b7c68334e8e0fe8c51f3f4bd, type: 2}
+  _audioMixerGroup: {fileID: 24300002, guid: 23aa3095b7c68334e8e0fe8c51f3f4bd, type: 2}
 --- !u!1 &1132835109
 GameObject:
   m_ObjectHideFlags: 0
@@ -2935,7 +2937,7 @@ MonoBehaviour:
   m_FillRect: {fileID: 2021610345}
   m_HandleRect: {fileID: 1466908809}
   m_Direction: 0
-  m_MinValue: 0.0001
+  m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 1
@@ -2944,7 +2946,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1194519704}
         m_TargetAssemblyTypeName: SoundsVolumeChanger, Assembly-CSharp
-        m_MethodName: ChangeEffectsVolume
+        m_MethodName: SetVolume
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2967,6 +2969,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundsVolumeChanger
   _audioMixerGroup: {fileID: 4861176300576988927, guid: 23aa3095b7c68334e8e0fe8c51f3f4bd, type: 2}
+  _parameterName: Effects
 --- !u!1 &1231991217
 GameObject:
   m_ObjectHideFlags: 0
